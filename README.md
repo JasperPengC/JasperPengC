@@ -20,14 +20,14 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JasperPengC/JasperPengC/main/assets/divider-about-light.svg?v=20261118v3">
     <img src="https://raw.githubusercontent.com/JasperPengC/JasperPengC/main/assets/divider-about.svg?v=20261118v3" alt="" width="100%">
   </picture>
+  
+喜欢把想法做成能上线的产品，也做背后那些不显眼但重要的系统。
 
-写的东西比较杂，从传统项目一路做到 AI 应用。广是挺广，精就谈不上了，慢慢补吧。
+代码交给 AI 敲，架构、Review 和上线我自己兜。
 
-现在写代码基本靠 AI，我负责挑刺、改错、收尾。
+*I like turning ideas into things that actually ship — and building the quiet systems behind them.*
 
-*Pretty mixed bag — traditional projects all the way to AI applications. Wide, sure; deep, not so much. Filling in the gaps as I go.*
-
-*These days AI writes most of the code; I do the nitpicking, fixing and finishing.*
+*AI does the typing; I own the architecture, review and shipping.*
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JasperPengC/JasperPengC/main/assets/divider-whatido.svg?v=20261118v3">
